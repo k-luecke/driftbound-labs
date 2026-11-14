@@ -1,4 +1,4 @@
-# Contributing to Drift Bound Labs
+# Contributing to Driftbound Labs
 
 Thanks for helping build a reproducible research platform.
 

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "driftbound"
 version = "0.1.0"
-description = "Drift Bound Labs: reproducible experiments in adaptive assurance and agent populations"
+description = "Driftbound Labs: reproducible experiments in adaptive assurance and agent populations"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.12"

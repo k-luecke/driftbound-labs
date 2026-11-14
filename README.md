@@ -1,6 +1,8 @@
-# Drift Bound Labs
+# Driftbound Labs
 
 > *Build systems that stay honest under drift: measure what changes, pay for what you observe, and never promote a story that has not survived an independent check.*
+
+**Lab site:** [driftboundlabs.com](https://driftboundlabs.com)
 
 Reproducible experiments in **adaptive assurance**, **agent populations**, **nonlinear control**, and **physical sensing** under uncertain and changing conditions.
 

@@ -1,7 +1,7 @@
-# SmartDream → Drift Bound Labs Legacy Mapping
+# SmartDream → Driftbound Labs Legacy Mapping
 
 This document maps concepts inspected **read-only** via `gh api` on
-[`k-luecke/smartdream`](https://github.com/k-luecke/smartdream) to the Drift Bound
+[`k-luecke/smartdream`](https://github.com/k-luecke/smartdream) to the Driftbound
 Labs reimplementation. **No code is imported or copied wholesale** from that
 repository. Symbolic names are retained only where they aid continuity; semantics
 are redefined operationally here.
@@ -10,7 +10,7 @@ Inspection date: 2026-09-16 (via GitHub Contents API on `main`).
 
 ## Summary table
 
-| Legacy (smartdream) | Location (legacy) | Drift Bound Labs stance |
+| Legacy (smartdream) | Location (legacy) | Driftbound Labs stance |
 |---------------------|-------------------|-------------------------|
 | Agent | `agents/agent.py` | Reimplemented: lean dataclass + genome/phenotype/memory/metrics |
 | Genome (y/x/v) | `agents/genome.py` | Reimplemented: bounded numeric traits + crossover/mutation/phenotype |
@@ -36,7 +36,7 @@ Inspection date: 2026-09-16 (via GitHub Contents API on `main`).
 
 Legacy `Agent` wired many engines (Seer, Kalman, Ritual, Schema, Vitality, Karma,
 Ecosystem, VisionChannel, Dose, ImmuneResponse, PathTraining) in `__init__`.
-Drift Bound Labs keeps a **minimal** agent: id, genome, phenotype, vitality/health,
+Driftbound Labs keeps a **minimal** agent: id, genome, phenotype, vitality/health,
 memory, correctness/consequence/utility tallies, generation, parent ids, alive flag,
 controller/expert params. Additional mythic engines are deferred.
 
